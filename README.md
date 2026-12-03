@@ -1,5 +1,15 @@
 # Práctica de metaheurísticas en el FHCP Challenge
 
+## Integrantes del equipo
+
+| Nombre | Matrícula |
+| --- | --- |
+| Cristian Armando Zurita Cervantes | 2430005 |
+| Rodrigo Damian Alvarez Aguilar | 2430570 |
+| José Santiago Infante Euresti | 2430026 |
+| Emmanuel Gibran Garcia Cervantes | 2330219 |
+| Fernando Guadalupe Flores Flores | 2430008 |
+
 ## Contenido de la entrega
 
 - `Informe_FHCP.docx` contiene el informe técnico, los resultados, las gráficas, el contraste con el FHCP y las referencias.
